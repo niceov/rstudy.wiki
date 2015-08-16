@@ -6,8 +6,9 @@
 1. list2
 
 ```r{
+sqrt(3)
 hi
-```}
+}
 
 
 links1
